@@ -1,0 +1,4 @@
+hacer la base de datos con estructura = completed
+
+registrar restaurantes en la base de datos = uncompleted
+

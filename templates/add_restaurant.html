@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Añade tu restaurante - SabrosApp</title>
+    <link rel="icon" href="/image/png/favicon.png" type="image/png">
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="/">
+                <img src="/image/png/favicon.png" alt="logo SabrosApp">
+                <strong>SabrosApp</strong>
+            </a>
+            <nav class="main-nav">
+                <a href="/">Inicio</a>
+                <a href="/about">Acerca</a>
+                <a href="/añadir_restaurante">Añadir un local</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+            <div class="header-actions">
+                <input class="search" placeholder="Buscar local..." aria-label="Buscar">
+                <a class="btn primary" href="/añadir_restaurante">Añadir</a>
+            </div>
+        </div>
+        <div class="mobile-nav" id="mobileNavAdd">
+                <a href="/">Inicio</a>
+                <a href="/about">Acerca</a>
+                <a href="/añadir_restaurante">Añadir un local</a>
+            </div>
+            
+    </header>
+
+    <main class="container">
+        <h1>Aquí haz el registro de tu restaurante</h1>
+        <form action='/registrar' method='POST' class="card">
+        <input name='nombre' placeholder='nombre' required>
+        <input name='ubicacion' placeholder='ubicación' required>
+        <textarea name='descripcion' placeholder='Descripción (minimo 140 caracteres)' required></textarea>
+        <button type='submit'>Guardar</button>
+    </form>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div>Dirección: Calle: juanito 123</div>
+            <div>Contacto: contacto@sabrosapp.com</div>
+        </div>
+    </footer>
+    <script src="/static/js/main.js"></script>
+</body>
+</html>

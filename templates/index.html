@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SabrosApp</title>
+    <link rel="icon" href="/image/png/favicon.png" type="image/png">
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="/">
+                <img src="/image/png/favicon.png" alt="SabrosApp logo">
+                <strong>SabrosApp</strong>
+            </a>
+            <nav class="main-nav">
+                <a href="/">Inicio</a>
+                <a href="/about">Acerca</a>
+                <a href="/añadir_restaurante">Añadir un local</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+            <div class="header-actions">
+                <input class="search" placeholder="Buscar local...">
+                <a class="btn primary" href="/añadir_restaurante">Buscar</a>
+            </div>
+        </div>
+        <div class="mobile-nav" id="mobileNav">
+                <a href="/">Inicio</a>
+                <a href="/about">Acerca</a>
+                <a href="/añadir_restaurante">Añadir un local</a>
+            </div>
+            
+    </header>
+
+    <main class="hero container">
+        <h1>Bienvenidos</h1>
+        <p class="lead">Busca tu local para un momento increíble</p>
+        <div class="search-big">
+            <input placeholder="¿Qué estás buscando? Ej. fiesta, reunión, cumpleaños...">
+            <button>Buscar</button>
+        </div>
+    </main>
+
+    <div class="dulces">
+        {% for fila in datos %}
+            <div class="ad-card card">
+                <div class="ad-image">
+                    <img src="/image/png/placeholder_anuncio.png" alt="{{ fila[1] }}">
+                </div>
+                <div class="ad-body">
+                    <h3>{{ fila[1] }}</h3>
+                    <small>{{ fila[2] }}</small>
+                    <p>{{ fila[3] }}</p>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="left">Dirección: Calle: juanito 123</div>
+            <div class="right">Contacto: contacto@sabrosapp.com</div>
+        </div>
+    </footer>
+    
+    <script src="/static/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+/* Estilos limpios para SabrosApp - blanco y naranja, responsive */
+:root{
+  --bg: #f8f1e4;
+  --accent: #ff7f2a; /* naranja principal */
+  --accent-dark: #e65c2a; /* naranja oscuro */
+  --text: var(--accent); /* color de texto principal */
+  --muted: #6b6b6b;
+  --container: 1100px;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family: Inter, Roboto, Arial, sans-serif;background:var(--bg);color:var(--text)}
+.container{max-width:var(--container);margin:0 auto;padding:0 16px}
+/* Header */
+.site-header{background:var(--bg);border-bottom:1px solid #f3f0ee;position:relative;z-index:20}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:24px 0}
+.logo{display:flex;align-items:center;gap:10px}
+.logo img{height:96px;width:96px;border-radius:14px}
+.logo strong{font-size:22px;color:var(--accent);font-weight:900}
+.main-nav{display:flex;gap:22px;align-items:center;flex:1;justify-content:center}
+.main-nav a{color:var(--accent);text-decoration:none;font-weight:800;padding:8px 12px;border-radius:10px}
+.main-nav a:hover{background:rgba(255,127,42,0.06)}
+.header-actions{display:flex;gap:12px;align-items:center}
+.search{padding:10px 14px;border-radius:24px;border:1px solid #f0e6de;width:240px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:10px;background:var(--accent);color:#fff;border:none;text-decoration:none}
+.btn.secondary{background:#f8f5f2;color:var(--accent);border:1px solid #ffe7d1}
+/* Hero */
+.hero{padding:90px 0 110px;text-align:center}
+.hero h1{font-size:56px;margin:0;color:var(--accent);line-height:1.02;font-weight:900;letter-spacing:1px}
+.hero .lead{display:block;margin-top:12px;font-size:22px;color:var(--accent-dark);font-style:italic}
+.search-big{max-width:700px;margin:22px auto 0;display:flex;gap:10px}
+.search-big input{flex:1;padding:14px 18px;border-radius:44px;border:1px solid #f2e6de;font-size:16px}
+.search-big button{background:var(--accent);color:#fff;border:none;border-radius:44px;padding:12px 20px;cursor:pointer;font-weight:800}
+/* Card */
+.card{background:#fff;border-radius:14px;padding:22px;box-shadow:0 8px 30px rgba(0,0,0,0.06);max-width:900px;margin:24px auto}
+.card p{color:var(--accent-dark)}
+.card input, .card textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #f3efe9;margin:10px 0}
+.card button{background:var(--accent);color:#fff;border:none;padding:10px 20px;border-radius:10px;cursor:pointer}
+/* Publicidad: tarjeta de anuncio dentro de .dulces */
+.dulces{display:flex;gap:20px;flex-wrap:wrap;justify-content:center;padding:24px 16px}
+.ad-card{width:320px;display:flex;flex-direction:column;overflow:hidden}
+.ad-card .ad-image{width:100%;height:180px;overflow:hidden;border-radius:10px}
+.ad-card .ad-image img{width:100%;height:100%;object-fit:cover;display:block}
+.ad-card .ad-body{padding:14px 10px;display:flex;flex-direction:column;gap:8px}
+.ad-card h3{margin:0;font-size:18px;color:var(--accent)}
+.ad-card p{margin:0;color:var(--accent-dark);font-size:14px}
+.ad-card .btn.secondary{align-self:flex-start;padding:8px 12px}
+/* Footer */
+.site-footer{border-top:1px solid #f3efe9;padding:26px 0;margin-top:36px}
+.site-footer .container{display:flex;justify-content:space-between;align-items:center}
+.site-footer small{color:var(--accent-dark)}
+/* Mobile nav & utilities */
+.menu-toggle{display:none;background:transparent;border:0;font-size:22px;cursor:pointer;color:var(--accent)}
+.mobile-nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);padding:10px 18px;border-top:1px solid #f1f1f1}
+.mobile-nav a{display:block;padding:10px 0;color:var(--accent);font-weight:700;text-decoration:none}
+.mobile-nav.mobile-active{display:block}
+/* Responsive */
+@media (max-width:900px){
+  .main-nav{display:none}
+  .search{display:none}
+  .menu-toggle{display:inline-flex}
+  .hero{padding:54px 0 64px}
+  .hero h1{font-size:42px}
+  .search-big{max-width:96%;flex-direction:column}
+  .search-big button{width:100%}
+  .ad-card{width:48%;max-width:46rem}
+}
+@media (max-width:600px){
+  .hero{padding:48px 0 56px}
+  .hero h1{font-size:34px}
+  .logo img{height:80px;width:80px}
+  .site-footer .container{flex-direction:column;gap:10px;text-align:center}
+  .ad-card{width:100%}
+}
+
+/* Links y texto en naranja: asegurar que <a> y textos comunes se vean naranjas */
+a, h1, h2, h3, p, label, small, strong, li{color:var(--text)}
+
+/* Accesibilidad: enfocar botones */
+.btn:focus, .menu-toggle:focus, .search:focus{outline:3px solid rgba(255,127,42,0.18);outline-offset:2px}
